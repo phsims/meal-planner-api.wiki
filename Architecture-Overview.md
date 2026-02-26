@@ -375,11 +375,15 @@ Options:
 - [x] DRF + CORS
 - [x] API documentation
 
-### Phase 2: Core Models (Current)
-- [ ] Recipe model
-- [ ] Ingredient model
-- [ ] User profile
-- [ ] Basic CRUD APIs
+### Phase 2: Core Models ✅
+- [x] Recipe model
+- [x] Ingredient model
+- [x] Tag model
+- [x] RecipeIngredient through model
+- [x] Basic CRUD APIs
+- [x] Django Admin interface
+- [x] API filtering and search
+- [ ] User profile (next)
 
 ### Phase 3: Meal Planning
 - [ ] MealPlan models
